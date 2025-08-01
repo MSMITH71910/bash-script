@@ -1,0 +1,59 @@
+# Log files
+*.log
+*.log.*
+/var/log/system_health.log*
+/var/log/health_checks/
+
+# Temporary files
+*.tmp
+*.temp
+*~
+.#*
+\#*#
+
+# System generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Runtime files
+*.pid
+*.sock
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Test output files
+test_output.txt
+quick_check_output.txt
+help_output.txt
+portfolio_demo.txt
+
+# Generated reports
+/var/lib/health-reports/
+/var/lib/system-health-metrics/
+/tmp/health_check_*
+/tmp/system_health_metrics.*
+
+# Configuration overrides (keep template)
+health_check.conf.local
+health_check.conf.production
+
+# Sensitive data
+*.key
+*.pem
+*.crt
+secrets.conf
